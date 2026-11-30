@@ -21,6 +21,11 @@ My rating: <a href="https://www.goodreads.com/review/show/9059086007">5 of 5 sta
 An easy, beginner guide to mastering React with TypeScript. It's the perfect quick-reference book to instantly refresh your memory on essential React terms and methods.
 <br/><br/>
 
+<a href="https://www.goodreads.com/book/show/223796582-full-stack-react-typescript-and-node" style="float: left; padding-right: 20px"><img border="0" alt="Full-Stack React, TypeScript, and Node: Build scalable and cloud-ready web applications using modern React, TypeScript, and Docker" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1737652857l/223796582._SX98_.jpg" /></a><a href="https://www.goodreads.com/book/show/223796582-full-stack-react-typescript-and-node">Full-Stack React, TypeScript, and Node: Build scalable and cloud-ready web applications using modern React, TypeScript, and Docker</a> by <a href="https://www.goodreads.com/author/show/7489602.David_Choi">David Choi</a><br/>
+My rating: <a href="https://www.goodreads.com/review/show/9057442242">4 of 5 stars</a><br /><br />
+very beginner-friendly introduction to building web application using react, typescript and node. clear and easy-to-follow. 
+<br/><br/>
+
 
 <a href="https://www.goodreads.com/book/show/233222634-learn-react-hooks" style="float: left; padding-right: 20px"><img border="0" alt="Learn React Hooks: Unlock scalable state, performance, and clean code with Hooks, Context, Suspense, and Form Actions" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1746630116l/233222634._SX98_.jpg" /></a><a href="https://www.goodreads.com/book/show/233222634-learn-react-hooks">Learn React Hooks: Unlock scalable state, performance, and clean code with Hooks, Context, Suspense, and Form Actions</a> by <a href="https://www.goodreads.com/author/show/17171136.Daniel_Bugl">Daniel Bugl</a><br/>
 My rating: <a href="https://www.goodreads.com/review/show/9042020674">5 of 5 stars</a><br /><br />
