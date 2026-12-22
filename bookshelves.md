@@ -11,6 +11,12 @@ The thing that I like about this book is how the author provides hands-on exampl
 This book delivers what the title offers. Building ai agent from scratch really shapes my understanding regarding how ai agent works and some critical elements that need careful consideration before deploying agents such as managing structured json output, memory management, human in the loop review, and evaluation. This book clarifies all of these things alongside hands-on exercise.
 <br/><br/>
 
+<a href="https://www.goodreads.com/book/show/60682349-practical-fraud-prevention" style="float: left; padding-right: 20px"><img border="0" alt="Practical Fraud Prevention: Fraud and AML Analytics for Fintech and eCommerce, Using SQL and Python" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1648114335l/60682349._SX98_.jpg" /></a><a href="https://www.goodreads.com/book/show/60682349-practical-fraud-prevention">Practical Fraud Prevention: Fraud and AML Analytics for Fintech and eCommerce, Using SQL and Python</a> by <a href="https://www.goodreads.com/author/show/21840486.Gilit_Saporta">Gilit Saporta</a><br/>
+My rating: <a href="https://www.goodreads.com/review/show/9192567259">4 of 5 stars</a><br /><br />
+highlighting key ideas about fraud prevention in various domain and how to prevent various type of fraud laid out clearly in this book.
+<br/><br/>
+
+
 <a href="https://www.goodreads.com/book/show/209933892-modern-full-stack-react-projects" style="float: left; padding-right: 20px"><img border="0" alt="Modern Full-Stack React Projects: Build, maintain, and deploy modern web apps using MongoDB, Express, React, and Node.js" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1718913756l/209933892._SX98_.jpg" /></a><a href="https://www.goodreads.com/book/show/209933892-modern-full-stack-react-projects">Modern Full-Stack React Projects: Build, maintain, and deploy modern web apps using MongoDB, Express, React, and Node.js</a> by <a href="https://www.goodreads.com/author/show/17171136.Daniel_Bugl">Daniel Bugl</a><br/>
 My rating: <a href="https://www.goodreads.com/review/show/7666673474">4 of 5 stars</a><br /><br />
 step-by-step explanation on this book really helps me comprehend how full stack react project constructed. having understood basics react first before reading this book is a must(React key concept by Maximilian Schwarzmüller is recommended). i really enjoy reading it and the code repository is so helpful for comprehending terms on the book.
